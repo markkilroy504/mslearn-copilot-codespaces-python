@@ -40,6 +40,12 @@ img{
               </p>
               <button onclick="window.location.href='/docs'" type="button" class="btn btn-info">Try it out</button>
               <button onclick="window.location.href='https://github.com/microsoft/codespaces-project-template-py/'" type="button" class="btn btn-info">Project source</button>
+              <form id="textForm" action="/submit" method="post" class="mt-3">
+                <div class="input-group">
+                  <input type="text" name="user_text" class="form-control" placeholder="Enter text" aria-label="Text input" />
+                  <button class="btn btn-primary" type="submit">Send</button>
+                </div>
+              </form>
             </div>
           </div>
         </div>
